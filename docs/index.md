@@ -8,6 +8,8 @@ layout: default
 
 - 本站：[https://gdvzz.github.io/](https://gdvzz.github.io/)
 
+- 本站：[www.gdvzz.com](https://www.gdvzz.com)
+
 - TnT（尝试和测试 Try&Test）：[https://gdvzz.github.io/tnt](https://gdvzz.github.io/tnt)
 
 - George 个人网站：[https://gdvzz.github.io/logd](https://gdvzz.github.io/logd)
