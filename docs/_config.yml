@@ -1,0 +1,7 @@
+theme: jekyll-theme-primer
+
+title: gdvzz # 增加title 否则报错
+description: George's Websites # 增加 description 否则报错
+
+# 设置时区
+timezone: Asia/Shanghai
